@@ -1,5 +1,5 @@
 
-<img src="https://algoryal.github.io/AlgoryalResources/Images/API-BANNER-TRANSPARENT.png" alt="AlgoryalAPI">
+<img src="https://algoryal.github.io/AlgoryalResources/Images/API-BANNER.png" alt="AlgoryalAPI">
 
 
 > The AlgoryalAPI is the core of all Algoryal projects. The API is accessible by anyone but is designed for internal use. We use the API to access descriptions, titles, lists, social links, and resources. The API is the central information container for the company.
