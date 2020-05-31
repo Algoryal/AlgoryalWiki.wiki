@@ -1,1 +1,1 @@
-Algoryal &copy; Edvard Busck-Nielsen 2019
+Algoryal &copy;
